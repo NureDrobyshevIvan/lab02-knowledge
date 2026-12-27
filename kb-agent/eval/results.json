@@ -1,0 +1,315 @@
+{
+  "k": 4,
+  "hit_at_k": 1.0,
+  "mrr": 1.0,
+  "in_scope": 15,
+  "out_of_scope": 4,
+  "rows": [
+    {
+      "query": "Як об'єднати дві гілки, щоб в історії було видно, де вони зійшлися?",
+      "expected": [
+        "Команди/Merge.md"
+      ],
+      "top": [
+        "Команди/Merge.md",
+        "Команди/Merge.md",
+        "Команди/Merge.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.28497636318206787,
+      "correct_distance": 0.28497636318206787
+    },
+    {
+      "query": "Чому після перенесення моїх комітів поверх main у них інші хеші?",
+      "expected": [
+        "Команди/Rebase.md"
+      ],
+      "top": [
+        "Команди/Rebase.md",
+        "Команди/Cherry-pick.md",
+        "Команди/Rebase.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2579423189163208,
+      "correct_distance": 0.2579423189163208
+    },
+    {
+      "query": "Як узяти з іншої гілки лише одне виправлення?",
+      "expected": [
+        "Команди/Cherry-pick.md"
+      ],
+      "top": [
+        "Команди/Cherry-pick.md",
+        "Команди/Cherry-pick.md",
+        "Команди/Cherry-pick.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.22011053562164307,
+      "correct_distance": 0.22011053562164307
+    },
+    {
+      "query": "Я запушив поганий коміт, як його безпечно скасувати?",
+      "expected": [
+        "Команди/Revert і reset.md"
+      ],
+      "top": [
+        "Команди/Revert і reset.md",
+        "Команди/Revert і reset.md",
+        "Команди/Revert і reset.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.23824143409729004,
+      "correct_distance": 0.23824143409729004
+    },
+    {
+      "query": "Як у повідомленні коміту показати, що зміна ламає сумісність?",
+      "expected": [
+        "Команди/Конвенція комітів.md"
+      ],
+      "top": [
+        "Команди/Конвенція комітів.md",
+        "Команди/Конвенція комітів.md",
+        "Команди/Конвенція комітів.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.3051494359970093,
+      "correct_distance": 0.3051494359970093
+    },
+    {
+      "query": "Що означають рядки <<<<<<< і >>>>>>> у файлі?",
+      "expected": [
+        "Конфлікти/Merge-конфлікт.md"
+      ],
+      "top": [
+        "Конфлікти/Merge-конфлікт.md",
+        "Конфлікти/Merge-конфлікт.md",
+        "Конфлікти/Merge-конфлікт.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.297107458114624,
+      "correct_distance": 0.297107458114624
+    },
+    {
+      "query": "Що робити, щоб ми рідше правили ті самі рядки одночасно?",
+      "expected": [
+        "Конфлікти/Запобігання конфліктам.md"
+      ],
+      "top": [
+        "Конфлікти/Запобігання конфліктам.md",
+        "Конфлікти/Запобігання конфліктам.md",
+        "Конфлікти/Запобігання конфліктам.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.28209614753723145,
+      "correct_distance": 0.28209614753723145
+    },
+    {
+      "query": "Як викласти недороблену функцію, щоб користувачі її не бачили?",
+      "expected": [
+        "Моделі розгалуження/Feature flags.md"
+      ],
+      "top": [
+        "Моделі розгалуження/Feature flags.md",
+        "Моделі розгалуження/Feature flags.md",
+        "Моделі розгалуження/Feature flags.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.28513044118881226,
+      "correct_distance": 0.28513044118881226
+    },
+    {
+      "query": "Навіщо в моделі Дріссена окрема гілка develop?",
+      "expected": [
+        "Моделі розгалуження/GitFlow.md"
+      ],
+      "top": [
+        "Моделі розгалуження/GitFlow.md",
+        "Моделі розгалуження/GitFlow.md",
+        "Моделі розгалуження/GitHub Flow.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2734094262123108,
+      "correct_distance": 0.2734094262123108
+    },
+    {
+      "query": "Який порядок роботи, якщо постійна гілка одна і все йде через pull request?",
+      "expected": [
+        "Моделі розгалуження/GitHub Flow.md"
+      ],
+      "top": [
+        "Моделі розгалуження/GitHub Flow.md",
+        "Код-рев'ю/Правила нашої команди.md",
+        "Моделі розгалуження/GitHub Flow.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.24211829900741577,
+      "correct_distance": 0.24211829900741577
+    },
+    {
+      "query": "Скільки днів може жити гілка, якщо вся команда вливає код в одну основну?",
+      "expected": [
+        "Моделі розгалуження/Trunk-based development.md",
+        "Конфлікти/Запобігання конфліктам.md"
+      ],
+      "top": [
+        "Моделі розгалуження/Trunk-based development.md",
+        "Моделі розгалуження/Trunk-based development.md",
+        "Код-рев'ю/Правила нашої команди.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.22937852144241333,
+      "correct_distance": 0.22937852144241333
+    },
+    {
+      "query": "Скільки рядків варто міняти за раз, щоб колеги швидко перевірили?",
+      "expected": [
+        "Код-рев'ю/Pull request.md"
+      ],
+      "top": [
+        "Код-рев'ю/Pull request.md",
+        "Код-рев'ю/Код-рев'ю.md",
+        "Команди/Конвенція комітів.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2609705924987793,
+      "correct_distance": 0.2609705924987793
+    },
+    {
+      "query": "За який час треба відповісти, якщо попросили переглянути код?",
+      "expected": [
+        "Код-рев'ю/Код-рев'ю.md"
+      ],
+      "top": [
+        "Код-рев'ю/Код-рев'ю.md",
+        "Код-рев'ю/Код-рев'ю.md",
+        "Код-рев'ю/Pull request.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.24963414669036865,
+      "correct_distance": 0.24963414669036865
+    },
+    {
+      "query": "Як заборонити пушити прямо в main на GitHub?",
+      "expected": [
+        "Код-рев'ю/Захист гілки.md"
+      ],
+      "top": [
+        "Код-рев'ю/Захист гілки.md",
+        "Код-рев'ю/Захист гілки.md",
+        "Код-рев'ю/Захист гілки.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2081173062324524,
+      "correct_distance": 0.2081173062324524
+    },
+    {
+      "query": "Як називають гілки в нашій команді?",
+      "expected": [
+        "Код-рев'ю/Правила нашої команди.md"
+      ],
+      "top": [
+        "Код-рев'ю/Правила нашої команди.md",
+        "Код-рев'ю/Правила нашої команди.md",
+        "Код-рев'ю/Правила нашої команди.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.2073720097541809,
+      "correct_distance": 0.2073720097541809
+    },
+    {
+      "query": "Що таке git submodule?",
+      "expected": [],
+      "top": [
+        "Команди/Конвенція комітів.md",
+        "Код-рев'ю/Правила нашої команди.md",
+        "Команди/Merge.md"
+      ],
+      "rank": null,
+      "best_distance": 0.36899054050445557,
+      "correct_distance": null
+    },
+    {
+      "query": "Як написати Dockerfile для Python?",
+      "expected": [],
+      "top": [
+        "Команди/Конвенція комітів.md",
+        "Код-рев'ю/Pull request.md",
+        "Моделі розгалуження/Trunk-based development.md"
+      ],
+      "rank": null,
+      "best_distance": 0.4464668035507202,
+      "correct_distance": null
+    },
+    {
+      "query": "Як створити індекс у PostgreSQL?",
+      "expected": [],
+      "top": [
+        "Команди/Конвенція комітів.md",
+        "Код-рев'ю/Pull request.md",
+        "Команди/Конвенція комітів.md"
+      ],
+      "rank": null,
+      "best_distance": 0.45363879203796387,
+      "correct_distance": null
+    },
+    {
+      "query": "Як приготувати сирники?",
+      "expected": [],
+      "top": [
+        "Код-рев'ю/Pull request.md",
+        "Код-рев'ю/Код-рев'ю.md",
+        "Команди/Конвенція комітів.md"
+      ],
+      "rank": null,
+      "best_distance": 0.4660339951515198,
+      "correct_distance": null
+    }
+  ],
+  "calibration": {
+    "max_correct": 0.3051494359970093,
+    "min_out": 0.36899054050445557,
+    "suggested": 0.337,
+    "table": [
+      {
+        "threshold": 0.25,
+        "in_kept": 7,
+        "out_accepted": 0
+      },
+      {
+        "threshold": 0.3,
+        "in_kept": 14,
+        "out_accepted": 0
+      },
+      {
+        "threshold": 0.35,
+        "in_kept": 15,
+        "out_accepted": 0
+      },
+      {
+        "threshold": 0.4,
+        "in_kept": 15,
+        "out_accepted": 1
+      },
+      {
+        "threshold": 0.45,
+        "in_kept": 15,
+        "out_accepted": 2
+      },
+      {
+        "threshold": 0.5,
+        "in_kept": 15,
+        "out_accepted": 4
+      },
+      {
+        "threshold": 0.55,
+        "in_kept": 15,
+        "out_accepted": 4
+      },
+      {
+        "threshold": 0.6,
+        "in_kept": 15,
+        "out_accepted": 4
+      }
+    ]
+  }
+}

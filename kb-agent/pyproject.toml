@@ -1,0 +1,23 @@
+[project]
+name = "kb-agent"
+version = "1.0.0"
+description = "Агент з базою знань: сховище Obsidian, індекс Chroma, дії search_knowledge і read_note (Git і робочі процеси команди)"
+readme = "README.md"
+authors = [
+    { name = "Дробишев Іван Сергійович", email = "ivan.drobyshev@nure.ua" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.9.0",
+    "python-dotenv>=1.2.4",
+    "chromadb>=1.0.0",
+    "python-frontmatter>=1.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
